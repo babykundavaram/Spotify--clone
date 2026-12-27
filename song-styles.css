@@ -1,0 +1,243 @@
+.song-detail-container {
+    color: #fff;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.song-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.back-link {
+    color: #1DB954;
+    text-decoration: none;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.share-btn {
+    background: #1DB954;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.share-btn:hover {
+    background: #1ed760;
+}
+
+.song-player-section {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.song-image-container {
+    margin-bottom: 40px;
+}
+
+.song-image-container img {
+    width: 300px;
+    height: 300px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    object-fit: cover;
+}
+
+.song-title {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.song-artist {
+    font-size: 1.3em;
+    color: #b3b3b3;
+    margin-bottom: 30px;
+}
+
+.player-animation {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 8px;
+    margin: 40px 0;
+    height: 150px;
+}
+
+.bar {
+    width: 8px;
+    background: linear-gradient(to top, #1DB954, #1ed760);
+    border-radius: 4px;
+    animation: dance 0.6s ease-in-out infinite;
+}
+
+.bar:nth-child(1) { animation-delay: 0s; height: 40px; }
+.bar:nth-child(2) { animation-delay: 0.1s; height: 60px; }
+.bar:nth-child(3) { animation-delay: 0.2s; height: 80px; }
+.bar:nth-child(4) { animation-delay: 0.3s; height: 100px; }
+.bar:nth-child(5) { animation-delay: 0.4s; height: 120px; }
+.bar:nth-child(6) { animation-delay: 0.3s; height: 100px; }
+.bar:nth-child(7) { animation-delay: 0.2s; height: 80px; }
+.bar:nth-child(8) { animation-delay: 0.1s; height: 60px; }
+.bar:nth-child(9) { animation-delay: 0s; height: 40px; }
+
+@keyframes dance {
+    0%, 100% {
+        height: 40%;
+        opacity: 0.7;
+    }
+    50% {
+        height: 100%;
+        opacity: 1;
+    }
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.control-btn {
+    background: #1DB954;
+    color: #000;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.control-btn:hover {
+    background: #1ed760;
+    transform: scale(1.1);
+}
+
+.control-btn.prev, .control-btn.next {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2em;
+}
+
+.song-progress {
+    width: 100%;
+    height: 6px;
+    background: #404040;
+    border-radius: 3px;
+    margin: 30px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #1DB954;
+    width: 35%;
+}
+
+.time-info {
+    display: flex;
+    justify-content: space-between;
+    color: #b3b3b3;
+    font-size: 0.9em;
+    margin-bottom: 40px;
+}
+
+.song-info-section {
+    background: #282828;
+    padding: 40px;
+    border-radius: 12px;
+    border-left: 4px solid #1DB954;
+    text-align: left;
+}
+
+.info-group {
+    margin-bottom: 30px;
+}
+
+.info-group:last-child {
+    margin-bottom: 0;
+}
+
+.info-label {
+    color: #1DB954;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.info-value {
+    color: #fff;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.info-description {
+    color: #b3b3b3;
+    line-height: 1.6;
+    font-size: 0.95em;
+}
+
+.lyrics-section {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+.lyrics-section h3 {
+    color: #1DB954;
+    margin-bottom: 20px;
+}
+
+.lyrics-text {
+    color: #b3b3b3;
+    line-height: 2;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .song-image-container img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .song-title {
+        font-size: 1.8em;
+    }
+
+    .bar {
+        width: 6px;
+    }
+
+    .control-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2em;
+    }
+
+    .song-info-section {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,109 @@
+.support-container {
+    color: #fff;
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.support-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.support-header h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #1DB954;
+}
+
+.support-header p {
+    font-size: 1.1em;
+    color: #b3b3b3;
+}
+
+.support-section {
+    background: #282828;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 4px solid #1DB954;
+}
+
+.support-section h2 {
+    color: #1DB954;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+.support-section p {
+    color: #b3b3b3;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background: #333333;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-card i {
+    font-size: 2.5em;
+    color: #1DB954;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #b3b3b3;
+}
+
+.contact-card a {
+    color: #1DB954;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #1DB954;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.faq-item {
+    background: #333333;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.faq-item h3 {
+    color: #1DB954;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    color: #b3b3b3;
+}
